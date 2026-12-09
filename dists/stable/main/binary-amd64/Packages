@@ -1,16 +1,16 @@
 Package: cloudcosttree
 Priority: optional
 Section: 
-Installed-Size: 36167
+Installed-Size: 36175
 Maintainer: CloudCostTree <support@cloudcosttree.com>
 Architecture: amd64
-Version: 0.2.37
-Filename: pool/main/c/cloudcosttree/cloudcosttree_0.2.37_amd64.deb
-Size: 10221426
-MD5sum: 82aec283c56147c5070aeade82bc9443
-SHA1: b5ff6198e141d6dcafaa29847ab28a9bca2a8efb
-SHA256: de297a08b25d336cf2a0b96a28917f85d5e06f5db0ae73c7de50f8809456cd50
-SHA512: a2607d6e2487eece9db95dba1c4d43b15c93aa8cf49ff162e479c0534e76af97b7bfd025c9c44fe51b1346cb5efcee632c6fca466f9d6c32ae4ec7ca69b4c338
+Version: 0.2.38
+Filename: pool/main/c/cloudcosttree/cloudcosttree_0.2.38_amd64.deb
+Size: 10224996
+MD5sum: b46183f0ff9bc933477a8f8a410feacf
+SHA1: e3f54444068b8189d55c862e99d8b5fe3885070b
+SHA256: 6b2f0531e0b29f85ee7e7104fb0e46894eacbf788fdd8265c5c18bfc38b3a6f2
+SHA512: be32625822b9884f9096ece76fd4c5aef809752367b7c971a878b004257dc1687a89fa6bd3dec32fa9975b2b588837abbbf6b4b5b60f5470a0e90d87eded71d7
 Description: Estimate AWS infrastructure costs in a hierarchical tree before you apply
 Homepage: https://cloudcosttree.com
 
